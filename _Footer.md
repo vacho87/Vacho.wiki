@@ -1,1 +1,0 @@
-This scheme demonstrates states and relationships between them that represent business trip life-cycle
